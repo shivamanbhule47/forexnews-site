@@ -1,5 +1,5 @@
 {
-  "name": "forexnews-site",
+  "name": "forexnews-app",
   "main": "worker.js",
   "compatibility_date": "2026-09-01",
   "d1_databases": [{ "binding": "DB", "database_name": "forexnews", "database_id": "73c07313-8f91-45f6-a710-bcc29b3a5633" }]
